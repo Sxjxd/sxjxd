@@ -11,14 +11,12 @@
   <!-- REAL-TIME VISITOR COUNTER -->
   <img src="https://komarev.com/ghpvc/?username=sxjxd&label=Profile%20Views&color=2563EB&style=flat-square" alt="Profile Views" />
   <br /><br />
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,30:2563EB,50:FFFFFF,70:2563EB,100:0D1117&height=3" width="100%" alt="divider" />
+  <img src="./divider.svg" width="100%" alt="Animated cobalt divider" />
 </div>
 
 ## ⚡ Executive Summary
 
 A techy working across technology strategy, enterprise systems architecture, and digital transformation. Backed by a strong foundation in computer science and programming, focused on orchestrating AI integrations and automation workflows to eliminate operational friction, optimize business infrastructure, and scale fluidly.
-
----
 
 ## 💼 Professional Ventures & Leadership
 
@@ -32,14 +30,6 @@ A techy working across technology strategy, enterprise systems architecture, and
 
 #### 🛡️ IT Executive at **[TecRoot](https://www.tecroot.lk)**
 -   Managing internal IT infrastructure, business systems integration, and digital platform initiatives.
-
----
-
-<div align="center">
-  <img src="./motion-banner.svg" width="100%" alt="Cobalt motion banner" />
-</div>
-
----
 
 ## 🛠️ Products & Active Builds
 
@@ -59,8 +49,8 @@ A techy working across technology strategy, enterprise systems architecture, and
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sxjxd&hide_border=true&background=0F172A&stroke=1E3A8A&ring=3B82F6&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=3B82F6&currStreakLabel=3B82F6&sideLabels=FFFFFF&dates=94A3B8" alt="Contribution Streak" width="100%" />
   <br /><br />
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,30:2563EB,50:FFFFFF,70:2563EB,100:0D1117&height=3" width="100%" alt="divider" />
-  <br /><br />
+  <img src="./footer.svg" width="100%" alt="Cobalt animated footer" />
+  <br />
   <em>“Build with purpose, iterate with passion”</em>
   <br /><br />
   <a href="https://www.linkedin.com/in/sxjxd/"><strong>Connect on LinkedIn 🤝</strong></a>

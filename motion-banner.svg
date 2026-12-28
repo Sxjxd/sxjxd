@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 100" width="100%" role="img" aria-label="Cobalt motion banner">
+  <defs>
+    
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="0.9" fill="#3B82F6" opacity="0.28" />
+    </pattern>
+    <radialGradient id="gridMaskGrad" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="800" height="100" fill="url(#gridMaskGrad)" />
+    </mask>
+
+    
+    <linearGradient id="lineMain" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0" />
+      <stop offset="22%" stop-color="#2563EB" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.95" />
+      <stop offset="78%" stop-color="#2563EB" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="lineSub" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0" />
+      <stop offset="30%" stop-color="#1E3A8A" stop-opacity="0.5" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.55" />
+      <stop offset="70%" stop-color="#1E3A8A" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.32" />
+      <stop offset="55%" stop-color="#2563EB" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  
+  <rect width="800" height="100" fill="url(#dots)" mask="url(#gridMask)" />
+
+  
+  <ellipse cx="400" cy="50" rx="220" ry="38" fill="url(#coreGlow)">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="5s" repeatCount="indefinite" />
+  </ellipse>
+
+  
+  <path id="w1" d="M 20 50 C 145 14, 275 86, 400 50 C 525 14, 655 86, 780 50" fill="none" stroke="url(#lineMain)" stroke-width="1.4" />
+  <path id="w2" d="M 20 50 C 145 86, 275 14, 400 50 C 525 86, 655 14, 780 50" fill="none" stroke="url(#lineSub)" stroke-width="1" />
+  <line x1="60" y1="50" x2="740" y2="50" stroke="url(#lineMain)" stroke-width="0.7" opacity="0.45" />
+
+  
+  <g filter="url(#glow)">
+    <circle r="3" fill="#FFFFFF">
+      <animateMotion dur="4.6s" repeatCount="indefinite">
+        <mpath href="#w1" />
+      </animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="4.6s" repeatCount="indefinite" />
+    </circle>
+    <circle r="2" fill="#3B82F6">
+      <animateMotion dur="4.6s" begin="-0.12s" repeatCount="indefinite">
+        <mpath href="#w1" />
+      </animateMotion>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.15;0.85;1" dur="4.6s" begin="-0.12s" repeatCount="indefinite" />
+    </circle>
+
+    <circle r="2.6" fill="#FFFFFF">
+      <animateMotion dur="5.2s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear">
+        <mpath href="#w2" />
+      </animateMotion>
+      <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.15;0.85;1" dur="5.2s" repeatCount="indefinite" />
+    </circle>
+    <circle r="1.8" fill="#3B82F6">
+      <animateMotion dur="5.2s" begin="-0.14s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear">
+        <mpath href="#w2" />
+      </animateMotion>
+      <animate attributeName="opacity" values="0;0.65;0.65;0" keyTimes="0;0.15;0.85;1" dur="5.2s" begin="-0.14s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  
+  <g filter="url(#glow)">
+    <circle cx="210" cy="50" r="2.2" fill="#2563EB" opacity="0.85" />
+    <circle cx="590" cy="50" r="2.2" fill="#2563EB" opacity="0.85" />
+
+    
+    <circle cx="400" cy="50" r="6" fill="none" stroke="#3B82F6" stroke-width="1">
+      <animate attributeName="r" values="5;24" dur="3s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.75;0" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="400" cy="50" r="6" fill="none" stroke="#FFFFFF" stroke-width="0.7">
+      <animate attributeName="r" values="5;24" dur="3s" begin="-1.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.45;0" dur="3s" begin="-1.5s" repeatCount="indefinite" />
+    </circle>
+
+    
+    <circle cx="400" cy="50" r="4" fill="#FFFFFF">
+      <animate attributeName="r" values="3.6;4.8;3.6" dur="3s" repeatCount="indefinite" />
+    </circle>
+  </g>
+</svg>
